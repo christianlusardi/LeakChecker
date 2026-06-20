@@ -148,7 +148,6 @@ Runs four automated test scenarios:
 ```
 ├── leak_checker.py   # Main script — email & password checking logic
 ├── run_test.py       # Automated test runner (4 test scenarios)
-├── CLAUDE.md         # Project context for AI assistants
 └── README.md         # This file
 ```
 
